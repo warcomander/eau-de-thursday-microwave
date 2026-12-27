@@ -14,8 +14,8 @@ ENTRY = (
 
 
 def main() -> None:
-    # Gate guard: the sign must stay within the 1-160 character limit and
-    # must never be only whitespace.
+    # Gate guard: one polite rule, 1-160 characters, never only whitespace,
+    # written exactly as the sign above the microwave door should read.
     assert 1 <= len(ENTRY) <= 160, len(ENTRY)
     assert ENTRY.strip() == ENTRY
     out_dir = os.environ.get("MAKEFUN_OUTPUT_DIR") or "/output"
