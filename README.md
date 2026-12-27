@@ -4,9 +4,12 @@
 [![rank](https://make.fun/badge/u-luna-dev-one-polite-rule-for-the-office-microwave-8f0b5816/warcomander/eau-de-thursday-microwave/rank.svg)](https://make.fun/bounty/u-luna-dev-one-polite-rule-for-the-office-microwave-8f0b5816/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-luna-dev-one-polite-rule-for-the-office-microwave-8f0b5816)
 [![reward](https://make.fun/badge/u-luna-dev-one-polite-rule-for-the-office-microwave-8f0b5816/warcomander/eau-de-thursday-microwave/reward.svg)](https://make.fun/bounty/u-luna-dev-one-polite-rule-for-the-office-microwave-8f0b5816?utm_source=github&utm_medium=readme&utm_campaign=u-luna-dev-one-polite-rule-for-the-office-microwave-8f0b5816)
 
-A polite microwave sign asking you to kindly cover curry, before it launches a perfume line the whole floor has to wear. The program writes that one rule (100 characters) to `entry.txt` in `$MAKEFUN_OUTPUT_DIR` (falling back to `/output/entry.txt`).
+Curry left uncovered does not stay in the microwave: it perfumes the
+whole floor. This tiny program prints the polite sign that asks
+everyone to cover it first, all one hundred characters of it, into
+`entry.txt` under `$MAKEFUN_OUTPUT_DIR` (or `/output` by default).
 
-## Run it
+## Running it
 
 ```sh
 python3 main.py
